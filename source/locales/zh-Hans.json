@@ -46,7 +46,7 @@
    {"id": "credential_storage", "title": "登录令牌", "body": "来自各项服务的令牌仅以 AfterFirstUnlockThisDeviceOnly 保护级别存储在本设备的 Keychain 中，且不可同步。只有 UsageNow App 及其自带的主屏幕 Widget 能够读取它们。它们绝不会写入 iCloud、发送到 Apple Watch，也不会发送给开发者。"},
    {"id": "provider_requests", "title": "向各项服务发出的请求", "body": "为了登录和刷新用量，您的设备会通过 HTTPS 直接连接该服务自己的登录页面和 API。该服务依照其自身的隐私政策接收这些请求。UsageNow 不使用代理、VPN、隧道或开发者服务器；登录期间，App 会短暂地在本设备的一个本地地址上监听，仅用于接收登录回复。"},
    {"id": "developer_boundary", "title": "开发者会收到什么", "body": "不会自动收到任何内容。开发者不会收到您的令牌、账户邮箱、套餐、用量数字或重置时间，也不存在 UsageNow 账户或数据库。"},
-   {"id": "local_records", "title": "存储在您设备上的内容", "body": "App 会保存最新的用量快照（账户标签、套餐名称、用量百分比、重置时间以及上次刷新的时间）、您的排序方式、语言选择、试用结束时间，以及一份简短的 Widget 按钮点按本地日志，用于故障排除。这些内容都保留在设备上。"},
+   {"id": "local_records", "title": "存储在您设备上的内容", "body": "App 会保存最新的用量快照（账户标签、套餐名称、用量百分比、重置时间以及上次刷新的时间）、您的排序方式、语言选择，以及一份简短的 Widget 按钮点按本地日志，用于故障排除。这些内容都保留在设备上。"},
    {"id": "app_group_watch", "title": "Widget 与 Apple Watch", "body": "App 与 Widget 通过本设备上的 App Group 共享快照。WatchConnectivity 会把同一份快照发送到您配对的 Apple Watch，以便其 App 和复杂功能显示；其中不包含令牌。"},
    {"id": "storekit", "title": "购买", "body": "StoreKit 会联系 Apple，以显示当地价格、购买 UsageNow Pro 以及恢复购买。付款由 Apple 处理；开发者不会收到您的付款信息。"},
    {"id": "excluded_practices", "title": "没有广告、分析或跟踪", "body": "UsageNow 不含广告、第三方分析、崩溃报告服务，也不会跨 App 或网站进行跟踪。它不出售数据、不建立用户画像，也不会索要您的密码。"},

@@ -117,7 +117,7 @@
    {
     "id": "local_records",
     "title": "Stored on your device",
-    "body": "The app keeps the latest usage snapshot (account label, plan name, usage percentages, reset times and the time of the last refresh), your sort order, language choice, trial end time and a short local log of Widget button taps for troubleshooting. This stays on the device."
+    "body": "The app keeps the latest usage snapshot (account label, plan name, usage percentages, reset times and the time of the last refresh), your sort order, language choice and a short local log of Widget button taps for troubleshooting. This stays on the device."
    },
    {
     "id": "app_group_watch",
